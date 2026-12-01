@@ -1,0 +1,8 @@
+# Runs the Connoisseur Companion app (src/mcp_server). Python 3.10 or newer.
+fastmcp==3.1.0
+mcp==1.25.0
+gradio==6.9.0
+langchain-core>=0.3
+langchain-ollama>=0.3      # local LLM (default)
+langchain-ibm>=0.3         # optional: IBM watsonx, as in the lab
+anthropic==0.84.0          # client.py sampling callback
