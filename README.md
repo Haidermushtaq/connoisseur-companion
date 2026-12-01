@@ -4,7 +4,7 @@ An AI agent that recommends California restaurants. You ask in plain English, so
 
 This is my capstone for the **IBM RAG and Agentic AI Professional Certificate** on Coursera. I built it one lab at a time across the 10 courses, and the final project scored 60/60. Every stage is still in this repo, from the first notebook that turns messy text into JSON to the MCP agent app at the end.
 
-<!-- VIDEO: on github.com, edit this README and drag portfolio/connoisseur_companion_demo.mp4 onto this line. GitHub turns it into a link that plays inline. Then delete this comment. -->
+https://github.com/user-attachments/assets/e6900152-c1a5-4621-8724-d9bb0b887811
 
 ![Demo of the agent calling MCP tools](portfolio/demo.gif)
 
